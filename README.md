@@ -39,6 +39,7 @@ Aqui estão algumas das tecnologias com as quais tenho trabalhado:
 
 | Projeto | Descrição | Link |
 | :--- | :--- | :---: |
+| **GeoRisk Compliance Engine** | Projeto de portfólio em engenharia de dados para triagem geoespacial de imóveis rurais. A consulta por código CAR cruza dados processados do Ibama e do CNUC e apresenta evidências e limites de cobertura. O monitoramento público usa Prometheus e Grafana. | [Consultar no GeoRisk](https://georisk.pmcdados.com.br/) · [Ver monitoramento da aplicação GeoRisk](https://grafana.pmcdados.com.br/) |
 | **Análises e Otimizações em SQL** | Coleção de scripts, procedures e otimizações de queries que desenvolvi para aprimorar o desempenho de bancos de dados. | <a href="https://pricmendes.github.io/SQL/">**Ver Projeto**</a> |
 | **Dashboards Interativos** | Dashboards desenvolvidos em Power BI e Excel para visualização e análise de dados de diferentes cenários de negócio. | <a href="https://pricmendes.github.io/dashs/">**Ver Projeto**</a> |
 | **Automações com VBA** | Scripts em VBA para automatizar tarefas repetitivas no Microsoft Office, aumentando a produtividade e reduzindo erros manuais. | <a href="https://pricmendes.github.io/VBA/">**Ver Projeto**</a> |
